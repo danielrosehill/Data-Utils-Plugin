@@ -132,3 +132,7 @@ Aggregated requirements live in [`requirements.txt`](requirements.txt). Each `SK
 ## License
 
 MIT — see [`LICENSE`](LICENSE).
+
+## Folded in
+
+- `loose-tasks`, retired 2026-11-05: skill publish-to-kaggle.
