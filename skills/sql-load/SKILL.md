@@ -23,8 +23,8 @@ Load a flat-file dataset into a SQL database.
 ## Procedure
 
 1. **Determine the connection**:
-   - **Existing connection config** — check `$CLAUDE_USER_DATA/Claude-Data-Wrangler/config.json` for saved database profiles. List them, let the user pick.
-   - **New connection** — ask the user for: backend, host/port OR file path, database name, username, and how to provide the password (env var name, 1Password reference via `op-vault`, or prompt at connection time). Never hard-code passwords in files. Save the non-secret parts of the profile to `$CLAUDE_USER_DATA/Claude-Data-Wrangler/config.json` if the user wants to reuse it.
+   - **Existing connection config** — check `$CLAUDE_USER_DATA/Data-Utils/config.json` for saved database profiles. List them, let the user pick.
+   - **New connection** — ask the user for: backend, host/port OR file path, database name, username, and how to provide the password (env var name, 1Password reference via `op-vault`, or prompt at connection time). Never hard-code passwords in files. Save the non-secret parts of the profile to `$CLAUDE_USER_DATA/Data-Utils/config.json` if the user wants to reuse it.
 2. **Confirm the target table**:
    - Table name (default: dataset filename stem, sanitised).
    - Schema (for Postgres / MSSQL).
@@ -44,7 +44,7 @@ Load a flat-file dataset into a SQL database.
 
 ## Connection config format
 
-`$CLAUDE_USER_DATA/Claude-Data-Wrangler/config.json`:
+`$CLAUDE_USER_DATA/Data-Utils/config.json`:
 
 ```json
 {

@@ -35,7 +35,7 @@ End-to-end pipeline: dataset → embeddings → vector DB upsert.
    - Track `chunk_id` and `parent_row_id` so downstream search can re-aggregate.
 4. **Attach metadata** — every vector carries payload metadata for filtering. Ask the user which columns to include (keep small; vector DBs aren't the place for big blobs).
 5. **Configure the target**:
-   - **Existing config**: look in `$CLAUDE_USER_DATA/Claude-Data-Wrangler/config.json` under `vector_profiles` for saved backends.
+   - **Existing config**: look in `$CLAUDE_USER_DATA/Data-Utils/config.json` under `vector_profiles` for saved backends.
    - **New config**: ask for backend, endpoint/URL, index/collection name, API key reference (env var / 1Password / prompt — never plaintext).
    - Create the index/collection if missing, with the correct vector dimension for the chosen model and a distance metric (cosine by default).
 6. **Embed in batches** (default 64 rows per batch) with retries on rate limits / transient errors.
@@ -46,7 +46,7 @@ End-to-end pipeline: dataset → embeddings → vector DB upsert.
 
 ## Config file structure
 
-`$CLAUDE_USER_DATA/Claude-Data-Wrangler/config.json`:
+`$CLAUDE_USER_DATA/Data-Utils/config.json`:
 
 ```json
 {

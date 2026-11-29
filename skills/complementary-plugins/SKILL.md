@@ -1,15 +1,14 @@
 ---
 name: complementary-plugins
-description: List and install plugins that complement data-wrangler: data-analyst, data-visualisation-and-publishing, document-to-markdown and 2 more.
+description: List and install plugins that complement data-utils: data-visualisation-and-publishing, document-to-markdown and 2 more.
 ---
 
 # Complementary plugins
 
-Plugins that split a job with `data-wrangler` or hand work to and from it.
+Plugins that split a job with `data-utils` or hand work to and from it.
 
 | Plugin | Marketplace | What it adds | Repo |
 |--------|-------------|--------------|------|
-| `data-analyst` | `danielrosehill` | First-pass data analysis toolkit: correlations, PII flagging, anomalies, hypothesis tests, data dictionaries, and trend analysis on a dataset in a… | https://github.com/danielrosehill/Claude-Data-Analyst-plugin |
 | `data-visualisation-and-publishing` | `danielrosehill` | Create static and interactive data visualisations for reports, repos, and data storytelling | https://github.com/danielrosehill/Claude-Data-Visualisation-And-Publishing-Plugin |
 | `document-to-markdown` | `danielrosehill` | Convert PDFs to clean Markdown, chunk into logical sections (chapters, indexes, appendices), and extract embedded tables to CSV | https://github.com/danielrosehill/document-to-markdown-plugin |
 | `hf-publisher-tools` | `danielrosehill` | Unofficial Hugging Face publisher skills for AI agents: create datasets, models and Spaces (static, Gradio, Docker), set visibility, build explainer… | https://github.com/danielrosehill/HF-Publisher-Tools-Plugin |
@@ -21,7 +20,6 @@ Plugins that split a job with `data-wrangler` or hand work to and from it.
 2. For each one the user wants, install it:
    ```bash
    claude plugins marketplace add danielrosehill/Claude-Code-Plugins   # once per machine
-   claude plugins install data-analyst@danielrosehill
    claude plugins install data-visualisation-and-publishing@danielrosehill
    claude plugins install document-to-markdown@danielrosehill
    claude plugins install hf-publisher-tools@danielrosehill
@@ -32,5 +30,5 @@ Plugins that split a job with `data-wrangler` or hand work to and from it.
 
 ## How they fit
 
-- document-to-markdown extracts tables from documents, data-wrangler cleans them, data-analyst analyses them, data-visualisation-and-publishing charts the findings.
-- data-wrangler packages and documents a dataset, hf-publisher-tools publishes it to Hugging Face, hf3d handles 3D assets and viewer Spaces.
+- document-to-markdown extracts tables from documents, data-utils cleans and analyses them, data-visualisation-and-publishing charts the findings.
+- data-utils packages and documents a dataset, hf-publisher-tools publishes it to Hugging Face, hf3d handles 3D assets and viewer Spaces.

@@ -1,4 +1,4 @@
-# Claude-Data-Wrangler Conventions
+# Data-Utils Conventions
 
 All skills in this plugin follow the conventions in this file. Skill authors should reference it from individual SKILL.md files rather than duplicating rules.
 
@@ -34,12 +34,12 @@ Loading to a remote system (SQL DB, vector DB, graph DB, HF Hub, API) that creat
 - **Plugin config / profiles** (SQL connection profiles, vector backend profiles, embedding defaults) lives in:
 
   ```
-  ${CLAUDE_USER_DATA:-${XDG_DATA_HOME:-$HOME/.local/share}/claude-plugins}/Claude-Data-Wrangler/
+  ${CLAUDE_USER_DATA:-${XDG_DATA_HOME:-$HOME/.local/share}/claude-plugins}/Data-Utils/
   ```
 
   with `config.json`, `data/`, `cache/`, `state/` subdirectories as needed.
 
-- **Never** write plugin data into `~/.claude/plugins/Claude-Data-Wrangler/` (that's the install dir and is clobbered on updates) or into `~/.claude/` directly.
+- **Never** write plugin data into `~/.claude/plugins/Data-Utils/` (that's the install dir and is clobbered on updates) or into `~/.claude/` directly.
 
 ## Secrets
 

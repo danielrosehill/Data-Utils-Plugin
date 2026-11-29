@@ -47,6 +47,17 @@ Detect PII in a dataset at column and cell level, and report findings.
    - **Keep** (explicit user decision, with rationale recorded).
 7. **Stop if catastrophic** — if the dataset contains special-category or high-risk PII (health, government IDs, credit cards), warn the user loudly and **require explicit confirmation** before any downstream publication steps.
 
+## Quick first pass (absorbed from data-analyst's pii-flag)
+
+For a fast column-level audit before the cell-level pass:
+
+- **Sensitivity levels**: `standard` (default) or `strict`, which also flags quasi-identifiers (`zip`, `postcode`, `gender`, `ethnicity`, `age`, DOB).
+- **Tooling**: `duckdb` for regex column scans at speed, `rg` for ad-hoc text files, `uv run --with presidio-analyzer python ...` for ML entity detection on free text (PERSON, LOCATION, ORGANIZATION).
+- **Sampling**: up to 1000 rows per string column. Also test Israeli ID (9 digits with checksum) alongside the per-country patterns above.
+- **Confidence**: high = header match plus value regex, medium = one of the two, low = value pattern only.
+- **Report extras**: write `<dataset>-pii-report.md` (column, detection basis, confidence, masked samples, recommendation), the count of rows containing any PII, and a callout when combining non-PII columns could re-identify individuals (k-anonymity concern).
+- Never print raw PII values; mask them (`j***@example.com`, `***-**-1234`).
+
 ## Dependencies
 
 ```bash

@@ -1,8 +1,8 @@
-# Claude-Data-Wrangler
+# Data Utils
 
 **Write-up:** [Claude Code plugins for non-coding work: homelab, data, media and admin](https://blog.danielrosehill.com/posts/claude-code-plugins-non-coding-workflows-xlkdop/)
 
-Data cleaning, enrichment, restructuring, and packaging skills for tabular and JSON datasets. Data visualisation is **out of scope** (handled by a separate plugin).
+Data cleaning, enrichment, restructuring, packaging and first-pass analysis skills for tabular and JSON datasets (formerly Data Wrangler plus Data Analyst). Data visualisation is **out of scope** (handled by a separate plugin).
 
 ## Skills
 
@@ -65,6 +65,26 @@ Data cleaning, enrichment, restructuring, and packaging skills for tabular and J
 | `geodata-formatter` | Convert CSV / tabular geodata into GeoJSON (or NDGeoJSON) with CRS reprojection and geometry inference |
 | `divergent-data-pipe` | Build an incremental sync from a canonical upstream into a downstream project that has diverged (renames / enrichments), preserving the divergence |
 
+### Analysis (absorbed from data-analyst)
+
+First-pass analysis on a CSV, Parquet or Excel file; assumes `duckdb`, `csvkit`, `miller` and `uv` on PATH.
+
+| Skill | Purpose |
+|---|---|
+| `setup-data-workspace` | Discover data files in the repo, load them into DuckDB, update CLAUDE.md with query instructions |
+| `correlation-analysis` | Pearson/Spearman/Kendall correlations, strongest pairs ranked |
+| `multivariate-analysis` | Partial correlations, VIF, regression with interactions, Lasso, PCA |
+| `anomaly-analysis` | Three-layer anomaly sweep: value sanity, distribution outliers, multivariate/temporal |
+| `hypothesis-testing` | Formalise a hypothesis, pick the test, return supports/refutes/inconclusive |
+| `trend-analysis` | Directional, seasonal, compositional and per-segment trends, narrated |
+| `standard-deviation` | SD, variance, IQR, MAD, CV with skew/heavy-tail/small-n flags |
+| `sample-size` | Effective sample size per question, underpowered segments, go/no-go |
+| `forensic-sweep` | Flag data that looks suspiciously clean, imputed, smoothed or pre-normalised |
+| `type-consistency-sweep` | Detect type inconsistencies that block analysis or DB loading; fix or delegate to sibling skills |
+| `data-dictionary-creator` | Merge auto-profiled schema with the user's description into a data dictionary |
+| `data-reporting` | Parametric PDF report (Typst) describing the dataset |
+| `analyst-data-enrichment` | Goal-driven enrichment: diagnose gaps against the analytical question, propose sources, plan and implement (distinct from the brainstorming `data-enrichment`) |
+
 ## Conventions
 
 Every skill follows the safety and data-layout rules in [`CONVENTIONS.md`](CONVENTIONS.md). Highlights:
@@ -103,7 +123,7 @@ Each skill updates the data dictionary so provenance is preserved end-to-end.
 ### Plugin
 
 ```bash
-claude plugins install data-wrangler@danielrosehill
+claude plugins install data-utils@danielrosehill
 ```
 
 ### Python dependencies (via uv)
@@ -131,7 +151,6 @@ Aggregated requirements live in [`requirements.txt`](requirements.txt). Each `SK
 
 ## Complementary plugins
 
-- [`data-analyst`](https://github.com/danielrosehill/Claude-Data-Analyst-plugin): First-pass data analysis toolkit: correlations, PII flagging, anomalies, hypothesis tests, data dictionaries, and trend…
 - [`data-visualisation-and-publishing`](https://github.com/danielrosehill/Claude-Data-Visualisation-And-Publishing-Plugin): Create static and interactive data visualisations for reports, repos, and data storytelling
 - [`document-to-markdown`](https://github.com/danielrosehill/document-to-markdown-plugin): Convert PDFs to clean Markdown, chunk into logical sections (chapters, indexes, appendices), and extract embedded…
 - [`hf-publisher-tools`](https://github.com/danielrosehill/HF-Publisher-Tools-Plugin): Unofficial Hugging Face publisher skills for AI agents: create datasets, models and Spaces (static, Gradio, Docker),…
@@ -142,5 +161,7 @@ Aggregated requirements live in [`requirements.txt`](requirements.txt). Each `SK
 MIT — see [`LICENSE`](LICENSE).
 
 ## Folded in
+
+- `data-analyst` (Claude-Data-Analyst-plugin), absorbed 2026-11-29: the analysis skills above; its `pii-flag` was merged into this plugin's `pii-flag` and its `data-enrichment` kept as `analyst-data-enrichment`. Original README and the superseded skill copies are in `earlier/Claude-Data-Analyst-plugin/`.
 
 - `loose-tasks`, retired 2026-11-05: skill publish-to-kaggle.

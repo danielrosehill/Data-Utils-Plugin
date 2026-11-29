@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# install-deps.sh — provision a uv-managed virtualenv for Claude-Data-Wrangler.
+# install-deps.sh — provision a uv-managed virtualenv for Data-Utils.
 #
 # Creates (or reuses) a venv at .venv inside the plugin directory and
 # installs every dependency listed in requirements.txt via uv.

@@ -57,7 +57,7 @@ Ingest a cleaned dataset into a target API or MCP server.
 
 ## Config file structure
 
-`$CLAUDE_USER_DATA/Claude-Data-Wrangler/config.json`:
+`$CLAUDE_USER_DATA/Data-Utils/config.json`:
 
 ```json
 {

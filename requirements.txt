@@ -1,4 +1,4 @@
-# Claude-Data-Wrangler — aggregated dependencies for all skills.
+# Data-Utils — aggregated dependencies for all skills.
 # Install everything with: ./scripts/install-deps.sh
 # Or cherry-pick per skill; each SKILL.md lists its minimum requirements.
 

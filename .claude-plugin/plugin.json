@@ -1,12 +1,27 @@
 {
-  "name": "data-wrangler",
-  "version": "1.4.0",
-  "description": "Data cleaning, enrichment, restructuring, and packaging skills for tabular and JSON datasets. Excludes data visualisation.",
+  "name": "data-utils",
+  "version": "1.5.0",
+  "description": "Data cleaning, enrichment, restructuring and packaging skills for tabular and JSON datasets, plus first-pass analysis (correlations, anomalies, hypothesis tests, trends, forensic sweeps, reports). Excludes data visualisation.",
   "author": {
     "name": "Daniel Rosehill",
     "url": "https://github.com/danielrosehill"
   },
-  "repository": "https://github.com/danielrosehill/Claude-Data-Wrangler-plugin",
+  "repository": "https://github.com/danielrosehill/Data-Utils-Plugin",
   "license": "MIT",
-  "keywords": ["data-cleaning", "data-enrichment", "etl", "csv", "json", "parquet", "huggingface", "iso3166", "iso4217"]
+  "keywords": [
+    "data-cleaning",
+    "data-enrichment",
+    "etl",
+    "csv",
+    "json",
+    "parquet",
+    "huggingface",
+    "iso3166",
+    "iso4217",
+    "data-analysis",
+    "eda",
+    "statistics",
+    "pii",
+    "anomaly-detection"
+  ]
 }
