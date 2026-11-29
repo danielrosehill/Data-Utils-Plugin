@@ -129,6 +129,14 @@ source .venv/bin/activate
 
 Aggregated requirements live in [`requirements.txt`](requirements.txt). Each `SKILL.md` lists its own minimum dependencies so you can install per-skill if preferred.
 
+## Complementary plugins
+
+- [`data-analyst`](https://github.com/danielrosehill/Claude-Data-Analyst-plugin): First-pass data analysis toolkit: correlations, PII flagging, anomalies, hypothesis tests, data dictionaries, and trend…
+- [`data-visualisation-and-publishing`](https://github.com/danielrosehill/Claude-Data-Visualisation-And-Publishing-Plugin): Create static and interactive data visualisations for reports, repos, and data storytelling
+- [`document-to-markdown`](https://github.com/danielrosehill/document-to-markdown-plugin): Convert PDFs to clean Markdown, chunk into logical sections (chapters, indexes, appendices), and extract embedded…
+- [`hf-publisher-tools`](https://github.com/danielrosehill/HF-Publisher-Tools-Plugin): Unofficial Hugging Face publisher skills for AI agents: create datasets, models and Spaces (static, Gradio, Docker),…
+- [`hf3d`](https://github.com/danielrosehill/HF3D-Plugin): Publish 3D assets (GLB/glTF/OBJ/STL) to Hugging Face as a browsable dataset, build a 3D viewer Space, optional…
+
 ## License
 
 MIT — see [`LICENSE`](LICENSE).
