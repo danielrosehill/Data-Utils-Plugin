@@ -1,6 +1,6 @@
 {
   "name": "data-utils",
-  "version": "1.5.0",
+  "version": "1.5.1",
   "description": "Data cleaning, enrichment, restructuring and packaging skills for tabular and JSON datasets, plus first-pass analysis (correlations, anomalies, hypothesis tests, trends, forensic sweeps, reports). Excludes data visualisation.",
   "author": {
     "name": "Daniel Rosehill",

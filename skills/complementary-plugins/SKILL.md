@@ -12,7 +12,6 @@ Plugins that split a job with `data-utils` or hand work to and from it.
 | `data-visualisation-and-publishing` | `danielrosehill` | Create static and interactive data visualisations for reports, repos, and data storytelling | https://github.com/danielrosehill/Claude-Data-Visualisation-And-Publishing-Plugin |
 | `document-to-markdown` | `danielrosehill` | Convert PDFs to clean Markdown, chunk into logical sections (chapters, indexes, appendices), and extract embedded tables to CSV | https://github.com/danielrosehill/document-to-markdown-plugin |
 | `hf-publisher-tools` | `danielrosehill` | Unofficial Hugging Face publisher skills for AI agents: create datasets, models and Spaces (static, Gradio, Docker), set visibility, build explainer… | https://github.com/danielrosehill/HF-Publisher-Tools-Plugin |
-| `hf3d` | `danielrosehill` | Publish 3D assets (GLB/glTF/OBJ/STL) to Hugging Face as a browsable dataset, build a 3D viewer Space, optional Sketchfab mirror | https://github.com/danielrosehill/HF3D-Plugin |
 
 ## Procedure
 
@@ -23,7 +22,6 @@ Plugins that split a job with `data-utils` or hand work to and from it.
    claude plugins install data-visualisation-and-publishing@danielrosehill
    claude plugins install document-to-markdown@danielrosehill
    claude plugins install hf-publisher-tools@danielrosehill
-   claude plugins install hf3d@danielrosehill
    ```
 3. If the user's setup discovers skills on demand instead of installing plugins (a skills catalogue or
    gateway), say so and don't install: search the catalogue for the plugin name instead.
@@ -31,4 +29,4 @@ Plugins that split a job with `data-utils` or hand work to and from it.
 ## How they fit
 
 - document-to-markdown extracts tables from documents, data-utils cleans and analyses them, data-visualisation-and-publishing charts the findings.
-- data-utils packages and documents a dataset, hf-publisher-tools publishes it to Hugging Face, hf3d handles 3D assets and viewer Spaces.
+- data-utils packages and documents a dataset, hf-publisher-tools publishes it to Hugging Face and also handles 3D assets and viewer Spaces.
